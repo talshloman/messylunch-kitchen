@@ -2,10 +2,10 @@
 // tools/build-web.mjs fills in the list: every file with its SHA-256.
 // A version is stored complete or not at all, so old and new files never mix.
 const FILES = {
- "version": "5d04b343e416",
+ "version": "e68368f38fba",
  "list": {
-  "index.html": "sha256-TP3zYHgVO5nVIKn8u4CuGd42tw/q2a9COax/IiTmvG0=",
-  "privacy.html": "sha256-eOziNl6QDUU1pjBuzxlufOQZdjhlUxUOBJwePLycmOo=",
+  "index.html": "sha256-z5v37iChRsYMsdjLtSAe36IHMY24NL8xFkDxz7UGFXI=",
+  "privacy.html": "sha256-Bat2mNljOggfqJzBeO7oq1IRWw8MjSUsKI9KnJF3j0U=",
   "reading.css": "sha256-opWemLPzd70dpevzzxtDAngZY37QxHsdMqxeqcVfPj0=",
   "site.webmanifest": "sha256-UP7UIKl8PETS+oM5LQqiLHYJ/lNsMCIfSoYjDjhdvHg=",
   "icon-192.png": "sha256-QP/uRvhYFkalfBqZXakq9GD7f5Q4FQQKpv5yuzaSCRM=",

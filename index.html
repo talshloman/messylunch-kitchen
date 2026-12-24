@@ -1,12 +1,12 @@
 <!doctype html>
-<html data-offline="1d0b19304331" lang="he" dir="rtl">
+<html data-offline="e34fe09b3d36" lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-SH6utnVwzTtNs82JeSeZvx/90ka7EVzkt95IWo4rghg='; style-src 'sha256-vZm9fOLEzEYfiHXwxi2XfG2Z4luW2KcjkQ9R3TueQRw='; worker-src 'self'; manifest-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-K4ZNYMycz5dS12pccOi5zxWU3Adnwd48xXo693iowNg='; style-src 'sha256-vZm9fOLEzEYfiHXwxi2XfG2Z4luW2KcjkQ9R3TueQRw='; worker-src 'self'; manifest-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffe2b0">
-<title>המטבח של מסי: משחק ריכוז והמתנה לילדים</title>
+<title>המטבח המבולגן: משחק ריכוז והמתנה לילדים</title>
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://kitchen.messylunch.com/">
@@ -16,7 +16,7 @@
 <meta name="description" content="משחק קצר על ריכוז והמתנה לגיל 7 עד 11: מגישים רק את המנה הנכונה, מחכים כשמגיעה אחרת, ובוחרים תוכנית לרגע שקשה. בקול, בעברית, בלי הרשמה ובלי פרסומות.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
-<meta property="og:title" content="המטבח של מסי: משחק ריכוז והמתנה לילדים">
+<meta property="og:title" content="המטבח המבולגן: משחק ריכוז והמתנה לילדים">
 <meta property="og:description" content="משחק קצר על ריכוז והמתנה לגיל 7 עד 11: מגישים רק את המנה הנכונה, מחכים כשמגיעה אחרת, ובוחרים תוכנית לרגע שקשה. בקול, בעברית, בלי הרשמה ובלי פרסומות.">
 <style>
 :root {
@@ -248,7 +248,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   /* ---------- reading aloud: recorded sentences (audio/<id>.mp3), one after the other ---------- */
   const player = new Audio(); let queue = [], wait = 0;
   const hush = () => { queue = []; clearTimeout(wait); player.pause(); };
-  const nextClip = () => { const id = queue.shift(); if (!id) return; player.src = `v-7d9b42d6d4/${id}.mp3`; player.play().catch(() => {}); };
+  const nextClip = () => { const id = queue.shift(); if (!id) return; player.src = `v-4e9212da05/${id}.mp3`; player.play().catch(() => {}); };
   player.onended = () => { wait = setTimeout(nextClip, 250); };
   player.onerror = nextClip; // a missing file never stops the game
   function read(ids, force) { hush(); if (save.voice || force) { queue = ids.slice(); nextClip(); } }
@@ -291,7 +291,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
     `<div class="box">${use(FOODS.find(f => f !== S.target), "hero")}מְחַכִּים</div></div>`;
 
   function start() {
-    screen(`<h1>הַמִּטְבָּח שֶׁל מֶסִי</h1>
+    screen(`<h1>הַמִּטְבָּח הַמְּבֻלְגָּן</h1>
       <p>הַיּוֹם מַגִּישִׁים רַק <b>${NAME[S.target]}</b>.<br>הִגִּיעָה צַלַּחַת אַחֶרֶת? מְחַכִּים.</p>${ruleBoxes()}
       ${btn("go", "לַמִּטְבָּח")}
       ${save.items.length ? `<p class="soft">הַמִּסְעָדָה שֶׁלָּכֶם</p><div class="shelf">${save.items.map(x => `<span>${x}</span>`).join("")}</div>` : ""}
@@ -341,7 +341,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
       { m: i => { r.mind = plain(MIND[i].t); next(); }, skip: next });
   }
   function story() {
-    screen(`<h2>לְמֶסִי יֵשׁ תָּכְנִית</h2><div class="story">
+    screen(`<h2>לְבָלָגָן יֵשׁ תָּכְנִית</h2><div class="story">
       <p><span class="e">🎂</span>אֲנִי רוֹצֶה עוּגָה עִם קַצֶּפֶת.</p>
       <p><span class="e">🖐️</span>מָה מַפְרִיעַ לִי? הַיָּד שֶׁלִּי קוֹפֶצֶת לְבַד.</p>
       <p><span class="e">💡</span>אָז אֲנִי מֵכִין תָּכְנִית מֵרֹאשׁ: אִם קוֹרֶה מַשֶּׁהוּ, אָז אֲנִי יוֹדֵעַ מָה לַעֲשׂוֹת.</p></div>${btn("go", "לִבְחֹר תָּכְנִית")}`,
@@ -428,7 +428,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
     const p = S.taskPlan || (S.plan && S.plan.t) || "", last = S.taskPlanId || (S.plan && S.plan.id);
     screen(`<h2>סִיַּמְנוּ לְהַיּוֹם</h2><svg class="hero" width="110" height="110" viewBox="0 0 120 120" aria-hidden="true"><use href="#i-face"/></svg>
       ${p ? `<p>סַפְּרוּ לְמִישֶׁהוּ מָה הָיְתָה הַתָּכְנִית:</p><div class="story"><p><b>${p}</b></p></div>` : ""}
-      <p>מֶסִי אוֹמֵר לְהִתְרָאוֹת. אֶפְשָׁר לִסְגֹּר אֶת הַמָּסָךְ.</p>${btn("adult", "לַמְּבֻגָּרִים", "alt")}
+      <p>בָּלָגָן אוֹמֵר לְהִתְרָאוֹת. אֶפְשָׁר לִסְגֹּר אֶת הַמָּסָךְ.</p>${btn("adult", "לַמְּבֻגָּרִים", "alt")}
       <p>${btn("new", "לִפְתֹּחַ מִטְבָּח חָדָשׁ", "alt")}</p>${TEST ? testTable() : ""}`,
       last ? ["end", "tell", last, "bye"] : ["end", "bye"], { adult: () => adult(end), new: () => { newSession(); tries = 0; start(); } });
   }

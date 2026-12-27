@@ -1,8 +1,8 @@
 <!doctype html>
-<html data-offline="e34fe09b3d36" lang="he" dir="rtl">
+<html data-offline="f988f5458aaa" lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-K4ZNYMycz5dS12pccOi5zxWU3Adnwd48xXo693iowNg='; style-src 'sha256-vZm9fOLEzEYfiHXwxi2XfG2Z4luW2KcjkQ9R3TueQRw='; worker-src 'self'; manifest-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-rFOWyP4A9RliqEOm5pe951MRRGictFXXxSyJmBIB4m0='; style-src 'sha256-vZm9fOLEzEYfiHXwxi2XfG2Z4luW2KcjkQ9R3TueQRw='; worker-src 'self'; manifest-src 'self'; img-src 'self'; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffe2b0">
@@ -186,19 +186,19 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   const NAME = { tomato: "עַגְבָנִיָּה", cucumber: "מְלָפְפוֹן", cheese: "גְּבִינָה", egg: "בֵּיצָה" };
   const PLANS = [
     { id: "p-hands", e: "🤲", t: "אִם מַגִּיעָה צַלַּחַת אַחֶרֶת, אָז הַיָּדַיִם נָחוֹת עַל הַשֻּׁלְחָן" },
-    { id: "p-whisper", e: "🤫", t: "אִם מַגִּיעָה צַלַּחַת אַחֶרֶת, אָז בְּלַחַשׁ: מְחַכִּים" },
-    { id: "p-eyes", e: "👀", t: "אִם מַגִּיעָה צַלַּחַת אַחֶרֶת, אָז הָעֵינַיִם מְלַוּוֹת אוֹתָהּ הַחוּצָה" },
+    { id: "p-whisper", e: "🤫", t: "אִם מַגִּיעָה צַלַּחַת אַחֶרֶת, אָז לוֹחֲשִׁים: מְחַכִּים" },
+    { id: "p-eyes", e: "👀", t: "אִם מַגִּיעָה צַלַּחַת אַחֶרֶת, אָז מִסְתַּכְּלִים עָלֶיהָ עַד שֶׁהִיא יוֹצֵאת" },
   ];
   const FLY_PLAN = { id: "p-fly", e: "🪰", t: "אִם הַזְּבוּב בָּא, אָז הָעֵינַיִם חוֹזְרוֹת לַצַּלַּחַת" };
   const TASKS = [
-    { id: "p-line", e: "✏️", t: "צַעַד רִאשׁוֹן בַּשִּׁעוּרִים", more: "אִם מִתְחַשֵּׁק לִי לָקוּם, אָז קֹדֶם עוֹד שׁוּרָה אַחַת" },
-    { id: "p-bag", e: "🎒", t: "לְסַדֵּר אֶת הַתִּיק", more: "אִם מִתְחַשֵּׁק לִי לְהַפְסִיק, אָז קֹדֶם עוֹד דָּבָר אֶחָד לַתִּיק" },
-    { id: "p-table", e: "🍽️", t: "לַעֲרֹךְ אֶת הַשֻּׁלְחָן", more: "אִם מִתְחַשֵּׁק לִי לְהַפְסִיק, אָז קֹדֶם עוֹד דָּבָר אֶחָד לַשֻּׁלְחָן" },
+    { id: "p-line", e: "✏️", t: "לְהַתְחִיל שִׁעוּרֵי בַּיִת", more: "אִם מִתְחַשֵּׁק לִי לָקוּם, אָז קֹדֶם כּוֹתְבִים עוֹד שׁוּרָה אַחַת" },
+    { id: "p-bag", e: "🎒", t: "לְסַדֵּר אֶת הַתִּיק", more: "אִם מִתְחַשֵּׁק לִי לְהַפְסִיק, אָז קֹדֶם שָׂמִים עוֹד דָּבָר אֶחָד בַּתִּיק" },
+    { id: "p-table", e: "🍽️", t: "לַעֲרֹךְ אֶת הַשֻּׁלְחָן", more: "אִם מִתְחַשֵּׁק לִי לְהַפְסִיק, אָז קֹדֶם שָׂמִים עוֹד דָּבָר אֶחָד עַל הַשֻּׁלְחָן" },
   ];
-  const BACK_PLAN = "אִם הָרֹאשׁ בּוֹרֵחַ, אָז חוֹזְרִים לַדָּבָר הָאַחֲרוֹן שֶׁעָשִׂיתִי";
+  const BACK_PLAN = "אִם הִתְחַלְתִּי לַחְשֹׁב עַל מַשֶּׁהוּ אַחֵר, אָז חוֹזְרִים לַדָּבָר הָאַחֲרוֹן שֶׁעָשִׂיתִי";
   const MIND = [
-    { e: "🍅", t: "עַל הַצַּלָּחוֹת" }, { e: "💭", t: "מַחְשָׁבָה אַחֶרֶת" },
-    { e: "🔔", t: "מַשֶּׁהוּ מִסָּבִיב" }, { e: "☁️", t: "רֹאשׁ רֵיק" },
+    { e: "🍅", t: "עַל הַצַּלָּחוֹת" }, { e: "💭", t: "עַל מַשֶּׁהוּ אַחֵר" },
+    { e: "🔔", t: "עַל רַעַשׁ אוֹ מַשֶּׁהוּ בַּחֶדֶר" }, { e: "☁️", t: "לֹא חָשַׁבְתִּי עַל כְּלוּם" },
   ];
   const ITEMS = ["🪴", "🕯️", "🖼️", "🪑", "🧺", "🫖", "🌻", "🎈", "🛎️", "🧁", "🎻", "🪞", "🐟", "🧸", "🎨", "🍓", "🌈", "🪁", "🥨", "🍉", "🦜", "⛲", "🎪", "🏮"];
 
@@ -220,7 +220,8 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   // Without nikud Hebrew is spelled with more letters: חִכִּיתֶם -> חיכיתם, not חכיתם
   const FULL = { "אמתי": "אמיתי", "בסבוב": "בסיבוב", "לסבוב": "לסיבוב", "בשעורים": "בשיעורים", "הטלויזיה": "הטלוויזיה", "הידים": "הידיים", "העינים": "העיניים", "היתה": "הייתה", "הכל": "הכול",
     "השלחן": "השולחן", "לשלחן": "לשולחן", "התכנית": "התוכנית", "תכנית": "תוכנית", "זהיתם": "זיהיתם", "חכיתם": "חיכיתם", "לבחר": "לבחור", "לכלם": "לכולם", "למבגרים": "למבוגרים", "לסגר": "לסגור",
-    "לעצר": "לעצור", "לערך": "לערוך", "לפתח": "לפתוח", "מגבל": "מוגבל", "נסיון": "ניסיון", "נסיתי": "ניסיתי", "נקוד": "ניקוד", "סימנו": "סיימנו", "עגבניה": "עגבנייה", "עכשו": "עכשיו", "קדם": "קודם" };
+    "לעצר": "לעצור", "לערך": "לערוך", "לפתח": "לפתוח", "מגבל": "מוגבל", "נסיון": "ניסיון", "נסיתי": "ניסיתי", "נקוד": "ניקוד", "סימנו": "סיימנו", "עגבניה": "עגבנייה", "עכשו": "עכשיו", "קדם": "קודם",
+    "לחשב": "לחשוב", "קשוט": "קישוט", "שעורי": "שיעורי", "סימתם": "סיימתם", "הירק": "הירוק", "הכחל": "הכחול", "המבלגן": "המבולגן" };
   const plain = s => s.replace(/[\u05D0-\u05EA\u0591-\u05BD\u05BF-\u05C7]+/g, w => { const b = bare(w); return b === w ? w : FULL[b] || b; });
   const T = s => (save.nikud ? s : plain(s));
   const pick = a => a[Math.floor(Math.random() * a.length)];
@@ -248,7 +249,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   /* ---------- reading aloud: recorded sentences (audio/<id>.mp3), one after the other ---------- */
   const player = new Audio(); let queue = [], wait = 0;
   const hush = () => { queue = []; clearTimeout(wait); player.pause(); };
-  const nextClip = () => { const id = queue.shift(); if (!id) return; player.src = `v-4e9212da05/${id}.mp3`; player.play().catch(() => {}); };
+  const nextClip = () => { const id = queue.shift(); if (!id) return; player.src = `v-3800237a63/${id}.mp3`; player.play().catch(() => {}); };
   player.onended = () => { wait = setTimeout(nextClip, 250); };
   player.onerror = nextClip; // a missing file never stops the game
   function read(ids, force) { hush(); if (save.voice || force) { queue = ids.slice(); nextClip(); } }
@@ -284,7 +285,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   function settings() {
     const s = (k, on, off) => `<button data-a="set" data-v="${k}" aria-pressed="${save[k]}">${save[k] ? on : off}</button>`;
     return `<div class="set">${s("sound", "🔔 צְלִילִים: כֵּן", "🔕 צְלִילִים: לֹא")}${s("voice", "🗣️ הַקְרָאָה: כֵּן", "🤐 הַקְרָאָה: לֹא")}` +
-      `${s("nikud", "נִקּוּד: כֵּן", "נִקּוּד: לֹא")}${s("calm", "🐢 מִטְבָּח רָגוּעַ: כֵּן", "🐢 מִטְבָּח רָגוּעַ: לֹא")}</div>`;
+      `${s("nikud", "נִקּוּד: כֵּן", "נִקּוּד: לֹא")}${s("calm", "🐢 בְּלִי לְמַהֵר: כֵּן", "🐢 בְּלִי לְמַהֵר: לֹא")}</div>`;
   }
   const toggle = back => k => { save[k] = !save[k]; persist(); if (k === "voice" && !save.voice) hush(); back(); };
   const ruleBoxes = () => `<div class="pair"><div class="box">${use(S.target, "hero")}מַגִּישִׁים</div>` +
@@ -292,7 +293,8 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
 
   function start() {
     screen(`<h1>הַמִּטְבָּח הַמְּבֻלְגָּן</h1>
-      <p>הַיּוֹם מַגִּישִׁים רַק <b>${NAME[S.target]}</b>.<br>הִגִּיעָה צַלַּחַת אַחֶרֶת? מְחַכִּים.</p>${ruleBoxes()}
+      <p>בָּלָגָן רוֹצֶה הַיּוֹם רַק <b>${NAME[S.target]}</b>.</p>
+      <p>הִגִּיעָה צַלַּחַת עִם ${NAME[S.target]}? <b>מַגִּישִׁים</b>.<br>הִגִּיעָה צַלַּחַת אַחֶרֶת? <b>מְחַכִּים</b>.</p>${ruleBoxes()}
       ${btn("go", "לַמִּטְבָּח")}
       ${save.items.length ? `<p class="soft">הַמִּסְעָדָה שֶׁלָּכֶם</p><div class="shelf">${save.items.map(x => `<span>${x}</span>`).join("")}</div>` : ""}
       ${settings()}<p>${btn("adult", "לַמְּבֻגָּרִים", "alt")}</p>`,
@@ -300,22 +302,23 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
       { go: () => (S.olives ? olivesRule() : how()), set: toggle(start), adult: () => adult(start) });
   }
   function olivesRule() {
-    screen(`<h2>כְּלָל נוֹסָף הַיּוֹם</h2><p>יֵשׁ זֵיתִים עַל הַצַּלַּחַת? מְחַכִּים.</p>
+    screen(`<h2>כְּלָל נוֹסָף הַיּוֹם</h2><p>בָּלָגָן לֹא רוֹצֶה זֵיתִים.<br>יֵשׁ זֵיתִים עַל הַצַּלַּחַת? <b>מְחַכִּים</b>, גַּם אִם יֵשׁ עָלֶיהָ ${NAME[S.target]}.</p>
       <div class="pair"><div class="box">${dish(S.target, false)}מַגִּישִׁים</div><div class="box">${dish(S.target, true)}מְחַכִּים</div></div>${btn("go", "הֵבַנְתִּי")}`,
       ["olives"], { go: how });
   }
   function how() {
     const calm = save.calm;
-    screen(`<h2>קֹדֶם מְנַסִּים</h2><p>${calm ? "אֵין זְמַן מֻגְבָּל. בּוֹחֲרִים: לְהַגִּישׁ אוֹ לְהַעֲבִיר." : "לְהַגִּישׁ: נוֹגְעִים בַּמִּטְבָּח.<br>לְחַכּוֹת: לֹא נוֹגְעִים."}</p>
-      <p class="soft">אַרְבַּע צַלָּחוֹת, עוֹד בְּלִי כּוֹכָבִים.</p>${btn("go", "מְנַסִּים")}`,
+    screen(`<h2>קֹדֶם מְנַסִּים</h2><p>כְּדֵי <b>לְהַגִּישׁ</b>, לוֹחֲצִים עַל הַכַּפְתּוֹר הַיָּרֹק.</p>
+      <p>כְּדֵי <b>לְחַכּוֹת</b>, ${calm ? "לוֹחֲצִים עַל הַכַּפְתּוֹר הַכָּחֹל, וְהַצַּלַּחַת עוֹבֶרֶת." : "לֹא לוֹחֲצִים עַל כְּלוּם, וְהַצַּלַּחַת מַמְשִׁיכָה לְבַד."}</p>
+      <p class="soft">${calm ? "אֶפְשָׁר לַחְשֹׁב כַּמָּה שֶׁרוֹצִים. " : ""}זֶה רַק נִסָּיוֹן: אַרְבַּע צַלָּחוֹת, בְּלִי כּוֹכָבִים.</p>${btn("go", "מְנַסִּים")}`,
       [calm ? "how-calm" : "how"], { go: () => play(true) });
   }
   let tries = 0;
   function practiceEnd(r) {
     const ok = r.serves + r.waits >= 3 || ++tries >= 3;
     screen(ok
-      ? `<h2>הַמִּטְבָּח נִפְתָּח</h2><p>עַל כָּל הַגָּשָׁה נְכוֹנָה הַשִּׁכְבָה שֶׁל הָעוּגָה גְּדֵלָה.<br>עַל כָּל הַמְתָּנָה נְכוֹנָה מְקַבְּלִים קַצֶּפֶת.</p><div class="cake">${cake([{ serves: GO, waits: WAIT }])}</div>${btn("go", "מַתְחִילִים")}`
-      : `<h2>עוֹד נִסָּיוֹן</h2><p>מַגִּישִׁים רַק <b>${NAME[S.target]}</b>. בַּשְּׁאָר מְחַכִּים.</p>${ruleBoxes()}${btn("more", "מְנַסִּים שׁוּב")}`,
+      ? `<h2>הַמִּטְבָּח נִפְתָּח</h2><p>עַכְשָׁו בּוֹנִים עוּגָה.</p><p>הִגַּשְׁתֶּם צַלַּחַת נְכוֹנָה? הָעוּגָה גְּדֵלָה.<br>חִכִּיתֶם כְּשֶׁהִגִּיעָה צַלַּחַת אַחֶרֶת? מְקַבְּלִים קַצֶּפֶת.</p><div class="cake">${cake([{ serves: GO, waits: WAIT }])}</div>${btn("go", "מַתְחִילִים")}`
+      : `<h2>עוֹד נִסָּיוֹן</h2><p>הִגִּיעָה צַלַּחַת עִם <b>${NAME[S.target]}</b>? לוֹחֲצִים עַל הַכַּפְתּוֹר הַיָּרֹק.<br>הִגִּיעָה צַלַּחַת אַחֶרֶת? מְחַכִּים.</p>${ruleBoxes()}${btn("more", "מְנַסִּים שׁוּב")}`,
       [ok ? "open" : "again-" + S.target], { go: () => { S.t0 = Date.now(); play(false); }, more: () => play(true) });
   }
 
@@ -325,36 +328,36 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
     if (g == null) {
       head = "מָה קָרָה בַּסִּבּוּב?";
       body = `<div class="pair"><div class="box">הִגַּשְׁתֶּם<b>${r.serves}</b>מִתּוֹךְ ${GO}</div><div class="box">חִכִּיתֶם<b>${r.waits}</b>מִתּוֹךְ ${WAIT}</div></div>`;
-      q = "לְכֻלָּם הָרֹאשׁ בּוֹרֵחַ לִפְעָמִים.";
+      q = "לְכֻלָּם קָשֶׁה לִפְעָמִים לְחַכּוֹת.";
     } else {
-      head = "רָצִיתִי וְיָצָא";
+      head = "מָה רְצִיתֶם וּמָה יָצָא";
       body = `<div class="pair"><div class="box">רְצִיתֶם לְחַכּוֹת<b>${g}</b></div><div class="box">חִכִּיתֶם<b>${r.waits}</b>מִתּוֹךְ ${WAIT}</div></div><p class="soft">וְהִגַּשְׁתֶּם ${r.serves} מִתּוֹךְ ${GO}.</p>`;
-      q = r.waits < g ? "מָה הִפְרִיעַ? אֶפְשָׁר לְנַסּוֹת תָּכְנִית אַחֶרֶת." : "מָה עָזַר לָכֶם?";
+      q = r.waits < g ? "חוֹשְׁבִים רֶגַע: מָה הִפְרִיעַ לָכֶם לְחַכּוֹת? אֶפְשָׁר לְנַסּוֹת תָּכְנִית אַחֶרֶת." : "חוֹשְׁבִים רֶגַע: מָה עָזַר לָכֶם לְחַכּוֹת?";
     }
     if (g == null) return screen(`<h2>${head}</h2><div class="cake">${cake(S.rounds)}</div>${body}<p><b>${q}</b></p>${btn("go", "הָלְאָה")}`,
       [`served-${r.serves}`, `waited-${r.waits}`, "everyone"], { go: () => (save.sessions ? planPick() : story()) });
     const next = () => (n < ROUNDS ? keep(r.waits < g ? "what-hard" : "what-helped", q) : closed());
     screen(`<h2>${head}</h2><div class="cake low">${cake(S.rounds)}</div>${body}
-      <p><b>לְאָן הָלַךְ הָרֹאשׁ בַּסִּבּוּב?</b></p><div class="opts two">${MIND.map((m, i) => opt("m", i, m)).join("")}</div>
+      <p><b>עַל מָה חֲשַׁבְתֶּם בַּסִּבּוּב?</b></p><div class="opts two">${MIND.map((m, i) => opt("m", i, m)).join("")}</div>
       <p class="soft">כָּל תְּשׁוּבָה טוֹבָה.</p>${btn("skip", "לְדַלֵּג", "alt")}`,
       [`wanted-${g}`, `waited-${r.waits}`, "mind"],
       { m: i => { r.mind = plain(MIND[i].t); next(); }, skip: next });
   }
   function story() {
     screen(`<h2>לְבָלָגָן יֵשׁ תָּכְנִית</h2><div class="story">
-      <p><span class="e">🎂</span>אֲנִי רוֹצֶה עוּגָה עִם קַצֶּפֶת.</p>
-      <p><span class="e">🖐️</span>מָה מַפְרִיעַ לִי? הַיָּד שֶׁלִּי קוֹפֶצֶת לְבַד.</p>
-      <p><span class="e">💡</span>אָז אֲנִי מֵכִין תָּכְנִית מֵרֹאשׁ: אִם קוֹרֶה מַשֶּׁהוּ, אָז אֲנִי יוֹדֵעַ מָה לַעֲשׂוֹת.</p></div>${btn("go", "לִבְחֹר תָּכְנִית")}`,
+      <p><span class="e">🎂</span>אֲנִי רוֹצֶה הַרְבֵּה קַצֶּפֶת.</p>
+      <p><span class="e">🖐️</span>אֲבָל כְּשֶׁמַּגִּיעָה צַלַּחַת אַחֶרֶת, הַיָּד שֶׁלִּי לוֹחֶצֶת לִפְנֵי שֶׁחָשַׁבְתִּי.</p>
+      <p><span class="e">💡</span>אָז אֲנִי מַחְלִיט מֵרֹאשׁ מָה לַעֲשׂוֹת. לָזֶה קוֹרְאִים תָּכְנִית.</p></div>${btn("go", "לִבְחֹר תָּכְנִית")}`,
       ["story"], { go: planPick });
   }
   function planPick() {
-    screen(`<h2>מָה הַתָּכְנִית הַיּוֹם?</h2><div class="opts">${PLANS.map((p, i) => opt("p", i, p)).join("")}</div>`,
+    screen(`<h2>בּוֹחֲרִים תָּכְנִית</h2><p>מָה תַּעֲשׂוּ כְּשֶׁתַּגִּיעַ צַלַּחַת אַחֶרֶת?</p><div class="opts">${PLANS.map((p, i) => opt("p", i, p)).join("")}</div>`,
       ["plan-today", ...PLANS.map(p => p.id)], { p: i => { S.plan = PLANS[i]; goal(); } });
   }
   function goal() {
     let v = null;
-    screen(`<h2>אוֹמְרִים אֶת זֶה בְּקוֹל</h2><div class="story"><p><span class="e">${S.plan.e}</span><b>${S.plan.t}</b></p></div>
-      <p><b>כַּמָּה פְּעָמִים תַּצְלִיחוּ לְחַכּוֹת?</b></p><p>בַּסִּבּוּב יִהְיוּ ${WAIT} צַלָּחוֹת שֶׁצָּרִיךְ לְחַכּוֹת בָּהֶן.</p>
+    screen(`<h2>אוֹמְרִים אֶת הַתָּכְנִית בְּקוֹל</h2><div class="story"><p><span class="e">${S.plan.e}</span><b>${S.plan.t}</b></p></div>
+      <p>בַּסִּבּוּב הַבָּא יִהְיוּ ${WAIT} צַלָּחוֹת שֶׁלֹּא מַגִּישִׁים.</p><p><b>בְּכַמָּה מֵהֶן תַּצְלִיחוּ לְחַכּוֹת? בּוֹחֲרִים מִסְפָּר.</b></p>
       <div class="nums" role="group" aria-label="מספר ההמתנות">${[0, 1, 2, 3, 4, 5, 6].map(n => `<button data-a="n" data-v="${n}" aria-pressed="false">${n}</button>`).join("")}</div>
       <button class="big" data-a="go" disabled>לַסִּבּוּב</button>`,
       ["say-it", S.plan.id, "goal"], { n: (n, b) => { v = +n; press(b); $("scr").querySelector('[data-a="go"]').disabled = false; }, go: () => { S.goal = v; play(false); } });
@@ -362,7 +365,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   function keep(clip, q) {
     screen(`<p><b>${q}</b></p><h2>נִשְׁאָרִים עִם הַתָּכְנִית?</h2><div class="story"><p><span class="e">${S.plan.e}</span><b>${S.plan.t}</b></p></div>
       <div class="opts">${opt("same", 0, { e: "👍", t: "נִשְׁאָרִים" })}${opt("other", 0, { e: "🔄", t: "תָּכְנִית אַחֶרֶת" })}
-      ${REDUCED.matches || save.calm ? "" : opt("fly", 0, { e: "🪰", t: "אֶתְגָּר: מַזְמִינִים אֶת הַזְּבוּב לַמִּטְבָּח" })}</div>`,
+      ${REDUCED.matches || save.calm ? "" : opt("fly", 0, { e: "🪰", t: "אֶתְגָּר: זְבוּב יָעוּף בַּמִּטְבָּח וִינַסֶּה לְהַפְרִיעַ" })}</div>`,
       [clip, "keep", S.plan.id], { same: goal, other: planPick, fly: () => { S.fly = true; S.plan = FLY_PLAN; goal(); } });
   }
 
@@ -379,25 +382,25 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
     }
     const done = x => { if (x && !save.items.includes(x)) { save.items.push(x); persist(); } sDone(); taskPick(); };
     screen(`<h2>הַמִּטְבָּח נִסְגָּר</h2><div class="cake">${cake(S.rounds)}</div>
-      ${S.offer.length ? `<p>מָה מוֹסִיפִים לַמִּסְעָדָה?</p><div class="opts three">${S.offer.map((x, i) => `<button class="opt" data-a="i" data-v="${i}" aria-label="פריט ${i + 1}"><span class="e">${x}</span></button>`).join("")}</div>` : `<p>הַמִּסְעָדָה מְלֵאָה!</p><div class="shelf">${save.items.map(x => `<span>${x}</span>`).join("")}</div>${btn("go", "הָלְאָה")}`}
+      ${S.offer.length ? `<p>בּוֹחֲרִים קִשּׁוּט אֶחָד לַמִּסְעָדָה שֶׁלָּכֶם.</p><div class="opts three">${S.offer.map((x, i) => `<button class="opt" data-a="i" data-v="${i}" aria-label="פריט ${i + 1}"><span class="e">${x}</span></button>`).join("")}</div>` : `<p>הַמִּסְעָדָה מְלֵאָה!</p><div class="shelf">${save.items.map(x => `<span>${x}</span>`).join("")}</div>${btn("go", "הָלְאָה")}`}
       <p class="soft">מַסְפִּיק לְהַיּוֹם בַּמִּטְבָּח.</p>`,
       [S.offer.length ? "closed" : "closed-full"], { i: i => done(S.offer[i]), go: () => done() });
   }
 
   /* ---------- five minutes away from the game ---------- */
   function taskPick() {
-    screen(`<h2>לוֹקְחִים אֶת הַתָּכְנִית הַחוּצָה</h2><p>חָמֵשׁ דַּקּוֹת שֶׁל מַשֶּׁהוּ אֲמִתִּי. מָה בּוֹחֲרִים?</p><div class="opts">${TASKS.map((t, i) => opt("t", i, t)).join("")}</div>${btn("no", "לֹא עַכְשָׁו", "alt")}`,
+    screen(`<h2>מְנַסִּים תָּכְנִית גַּם בְּלִי הַמִּשְׂחָק</h2><p>בּוֹחֲרִים דָּבָר אֶחָד, וְעוֹשִׂים אוֹתוֹ חָמֵשׁ דַּקּוֹת.</p><div class="opts">${TASKS.map((t, i) => opt("t", i, t)).join("")}</div>${btn("no", "לֹא עַכְשָׁו", "alt")}`,
       ["task"], { t: i => { S.task = TASKS[i]; prep(); }, no: end });
   }
   function prep() {
-    screen(`<h2>מְכִינִים מָקוֹם</h2><div class="opts">${[
-      { e: "🧹", t: "הַמָּקוֹם פָּנוּי" }, { e: "🔇", t: "הַטֵּלֵוִיזְיָה וְהַהוֹדָעוֹת כְּבוּיוֹת" }, { e: "👣", t: "יוֹדְעִים מָה הַצַּעַד הָרִאשׁוֹן" },
+    screen(`<h2>לִפְנֵי שֶׁמַּתְחִילִים</h2><p>לוֹחֲצִים עַל מַה שֶּׁכְּבָר מוּכָן.</p><div class="opts">${[
+      { e: "🧹", t: "הַמָּקוֹם פָּנוּי" }, { e: "🔇", t: "הַטֵּלֵוִיזְיָה וְהַהוֹדָעוֹת כְּבוּיוֹת" }, { e: "👣", t: "בָּרוּר מָה עוֹשִׂים קֹדֶם" },
     ].map((o, i) => opt("c", i, o)).join("")}</div>${btn("go", "הָלְאָה")}`,
       ["prep"], { c: (i, b) => b.setAttribute("aria-pressed", String(b.getAttribute("aria-pressed") !== "true")), go: taskPlan });
   }
   function taskPlan() {
     const ps = [{ id: S.task.id, e: "💪", t: S.task.more }, { id: "p-back", e: "↩️", t: BACK_PLAN }];
-    screen(`<h2>וּמָה הַתָּכְנִית כְּשֶׁקָּשֶׁה?</h2><div class="opts">${ps.map((p, i) => opt("p", i, p)).join("")}</div>`,
+    screen(`<h2>מָה תַּעֲשׂוּ אִם יִהְיֶה קָשֶׁה לְהַמְשִׁיךְ?</h2><p>בּוֹחֲרִים תָּכְנִית.</p><div class="opts">${ps.map((p, i) => opt("p", i, p)).join("")}</div>`,
       ["task-plan", ...ps.map(p => p.id)], { p: i => { S.taskPlan = ps[i].t; S.taskPlanId = ps[i].id; timer(); } });
   }
   let tick = 0;
@@ -406,7 +409,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
     clearInterval(tick); hush();
     screen(`<h2>${S.task.e} ${S.task.t}</h2><div class="story"><p><b>${S.taskPlan}</b></p></div>
       <div id="tbox"><div class="pie" id="pie" aria-hidden="true"></div><p id="clock" role="timer">5:00</p></div>
-      <p id="tmsg" class="soft">מַנִּיחִים אֶת הַמָּסָךְ בַּצַּד וּמַתְחִילִים.</p>
+      <p id="tmsg" class="soft">מַנִּיחִים אֶת הַמָּסָךְ בַּצַּד וּמַתְחִילִים. סִיַּמְתֶּם? חוֹזְרִים לְפֹה וְלוֹחֲצִים עַל "סִיַּמְנוּ".</p>
       <div class="pair">${btn("done", "סִיַּמְנוּ", "alt")}<button class="alt" data-a="hide">לְהַסְתִּיר שָׁעוֹן</button><button class="alt" data-a="five" id="five" hidden>עוֹד חָמֵשׁ דַּקּוֹת</button></div>`,
       "", { done: () => { clearInterval(tick); reflect(); },
         hide: (v, b) => { shown = !shown; $("tbox").hidden = !shown; b.textContent = T(shown ? "לְהַסְתִּיר שָׁעוֹן" : "לְהַרְאוֹת שָׁעוֹן"); },
@@ -421,7 +424,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
     draw(); tick = setInterval(draw, 500);
   }
   function reflect() {
-    screen(`<h2>הַתָּכְנִית עָזְרָה?</h2><div class="opts two">${["כֵּן", "קְצָת", "לֹא", "לֹא נִסִּיתִי"].map((t, i) => opt("h", t, { e: ["😀", "🙂", "😐", "🤷"][i], t })).join("")}</div><p class="soft">כָּל תְּשׁוּבָה טוֹבָה.</p>`,
+    screen(`<h2>הַתָּכְנִית עָזְרָה לָכֶם לְהַמְשִׁיךְ?</h2><div class="opts two">${["כֵּן", "קְצָת", "לֹא", "לֹא נִסִּיתִי"].map((t, i) => opt("h", t, { e: ["😀", "🙂", "😐", "🤷"][i], t })).join("")}</div><p class="soft">כָּל תְּשׁוּבָה טוֹבָה.</p>`,
       ["reflect"], { h: v => { S.helped = plain(v); end(); } });
   }
   function end() {
@@ -442,6 +445,9 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
   function adult(back) {
     const plan = S.taskPlan || (S.plan && S.plan.t);
     screen(`<h2>למבוגרים</h2>
+      <h3>מה קורה במשחק</h3><p>בלגן רוצה מאכל אחד. כשהוא מגיע, הילד לוחץ ומגיש. כשמגיעה צלחת אחרת, הילד מחכה ולא לוחץ. בכל סיבוב יש ${GO} צלחות להגיש ו־${WAIT} צלחות לחכות בהן, ומשחקים ${ROUNDS} סיבובים.</p>
+      <p>אחרי הסיבוב הראשון בוחרים תוכנית קצרה לרגע שקשה בו לחכות, למשל: "אם מגיעה צלחת אחרת, אז הידיים נחות על השולחן". לפני כל סיבוב נוסף הילד מנחש בכמה צלחות יצליח לחכות, ואחריו רואה מה יצא. בסוף אפשר לנסות תוכנית גם במשימה אמיתית של חמש דקות.</p>
+      <p>טעויות הן חלק מהמשחק, ולא מאבדים עליהן כוכבים. מי שלחוץ מהקצב יכול להפעיל במסך הפתיחה את "בלי למהר": הצלחת מחכה עד שבוחרים.</p>
       <h3>שאלה אחת לשיחה</h3><p><b>"מה הייתה התוכנית שלך, והיא עזרה?"</b></p>
       ${plan ? `<p>התוכנית שנבחרה היום: ${plain(plan)}.</p>` : ""}${S.helped ? `<p>התשובה לשאלה אם היא עזרה: ${S.helped}.</p>` : ""}
       <h3>איך עוזרים</h3><p>אפשר לעזור להכין מקום שקט ולהישאר קרוב. בחמש הדקות שאחרי המשחק לא צריך לבדוק אם הכול נכון. מספיק לומר מה ראיתם, למשל: "חזרת לזה אחרי שקמת".</p>
@@ -525,7 +531,7 @@ th, td { border-bottom: 2px solid var(--line); padding: 5px; text-align: center;
       if (served) { R.serves++; sServe(); say("זִהִיתֶם וְהִגַּשְׁתֶּם"); } else { R.waits++; sWait(); say("חִכִּיתֶם. בְּדִיּוּק כָּכָה"); }
       if (!R.practice) S.stars++;
       R.streak = 0; face("happy");
-    } else if (served) { R.wrong++; R.streak = 0; sBack(); face("oops"); say("אוּפְּס, זֹאת חוֹזֶרֶת לַמִּטְבָּח. מַמְשִׁיכִים"); }
+    } else if (served) { R.wrong++; R.streak = 0; sBack(); face("oops"); say(R.practice ? "אוּפְּס, אֶת זֹאת לֹא מַגִּישִׁים. מְחַכִּים" : "אוּפְּס, זֹאת חוֹזֶרֶת לַמִּטְבָּח. מַמְשִׁיכִים"); }
     else {
       R.missed++;
       if (R.practice) say("אֶת זֹאת מַגִּישִׁים");
